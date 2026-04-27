@@ -1,6 +1,6 @@
 # Best App
 
-`Best App` is an early Flutter project I built to explore mobile product design, Firebase authentication, and multi-screen navigation.
+`BEST App` is an early Flutter project I built to explore mobile product design, Firebase authentication, and multi-screen navigation.
 
 It combines authentication flows, a calendar/schedule experience, a QR scanner, and profile/settings screens in a single prototype. I am keeping it here as a portfolio project to show how I approached app structure, UI flows, and Firebase integration at the time.
 
